@@ -1,1 +1,26 @@
-Welcome to the game-demand-forecast wiki!
+# Game Demand Forecast - Wiki
+
+ゲーム業界のプレイヤー需要予測システムのドキュメント
+
+---
+
+## 📚 技術ドキュメント
+
+### GPU・環境関連
+- **[GPU Benchmark Results](GPU-Benchmark-Results)** - GTX 1060 6GBの性能評価結果
+- **[Cloud GPU Analysis](Cloud-GPU-Analysis)** - クラウドGPU必要性の分析
+
+### プロジェクト設計
+- **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
+
+---
+
+## 📖 プロジェクト情報
+
+メインリポジトリの[CLAUDE.md](https://github.com/rindguitar/game-demand-forecast/blob/main/CLAUDE.md)および[README.md](https://github.com/rindguitar/game-demand-forecast/blob/main/README.md)を参照してください。
+
+---
+
+## 🔄 更新履歴
+
+- 2026-04-01: Wiki初期化、GPU関連ドキュメント・言語選択分析を移行

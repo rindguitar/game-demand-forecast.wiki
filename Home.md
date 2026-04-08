@@ -14,6 +14,9 @@
 - **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
 - **[Game Review Datasets](Game-Review-Datasets)** - 利用可能なゲームレビューデータセット比較
 
+### 実装・検証結果
+- **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
+
 ---
 
 ## 📖 プロジェクト情報
@@ -24,5 +27,6 @@
 
 ## 🔄 更新履歴
 
+- 2026-04-08: 感情分析精度検証レポート（Issue #5）を追加
 - 2026-04-01: Wiki初期化、GPU関連ドキュメント・言語選択分析を移行
 - 2026-04-01: ゲームレビューデータセット比較を追加

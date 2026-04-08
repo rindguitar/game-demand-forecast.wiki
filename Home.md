@@ -9,6 +9,7 @@
 ### GPU・環境関連
 - **[GPU Benchmark Results](GPU-Benchmark-Results)** - GTX 1060 6GBの性能評価結果
 - **[Cloud GPU Analysis](Cloud-GPU-Analysis)** - クラウドGPU必要性の分析
+- **[Finetuning Benchmark](Finetuning-Benchmark)** - DistilBERTファインチューニングベンチマーク結果
 
 ### プロジェクト設計
 - **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
@@ -27,6 +28,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-04-09: DistilBERTファインチューニングベンチマーク結果を追加（Issue #6準備）
 - 2026-04-08: 感情分析精度検証レポート（Issue #5）を追加
 - 2026-04-01: Wiki初期化、GPU関連ドキュメント・言語選択分析を移行
 - 2026-04-01: ゲームレビューデータセット比較を追加

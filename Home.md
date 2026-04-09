@@ -18,6 +18,9 @@
 ### 実装・検証結果
 - **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
 
+### 機械学習基礎知識
+- **[Train/Val/Test Split](Train-Val-Test-Split)** - データセット分割の役割と必要性（学習・検証・テストの違い）
+
 ---
 
 ## 📖 プロジェクト情報
@@ -28,6 +31,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-04-09: Train/Val/Test分割の基礎知識を追加（機械学習基礎）
 - 2026-04-09: DistilBERTファインチューニングベンチマーク結果を追加（Issue #6準備）
 - 2026-04-08: 感情分析精度検証レポート（Issue #5）を追加
 - 2026-04-01: Wiki初期化、GPU関連ドキュメント・言語選択分析を移行

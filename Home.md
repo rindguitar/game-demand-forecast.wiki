@@ -22,6 +22,8 @@
 - **[Train/Val/Test Split](Train-Val-Test-Split)** - データセット分割の役割と必要性（学習・検証・テストの違い）
 - **[NaN（欠損データ）](NaN-Missing-Data)** - NaNとは何か、発生理由、対処法
 - **[過学習（Overfitting）](Overfitting)** - 過学習とは何か、なぜ起きるのか、防ぐ方法（Issue #6の実例付き）
+- **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
+- **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 
 ---
 
@@ -33,6 +35,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-04-27: 推論パイプラインとランダムシード選択ガイドを追加（Learning Curve実験完了後）
 - 2026-04-14: 過学習（Overfitting）の基礎知識を追加（機械学習基礎・Issue #6の実例付き）
 - 2026-04-14: NaN（欠損データ）の基礎知識を追加（機械学習基礎）
 - 2026-04-09: Train/Val/Test分割の基礎知識を追加（機械学習基礎）

@@ -129,6 +129,81 @@ for epoch in range(epochs):
 - ✅ 学習中に何度も評価して調整
 - ✅ 過学習を検出できる
 
+#### 🎯 Best Model保存の基準はVal Accuracy
+
+**重要**: 学習中に最高性能のモデルを保存する際は、**Val Accuracyを基準にする**のが正しい実装です。
+
+```python
+# 正しい実装
+if val_accuracy > best_val_accuracy:
+    best_val_accuracy = val_accuracy
+    best_epoch = epoch + 1
+    torch.save(model.state_dict(), model_save_path)  # ← Val基準で保存
+    print(f"✅ New best model saved! (Val Acc: {val_accuracy:.2%})")
+```
+
+**Test Accuracyで保存してはいけない理由**:
+
+1. **Test set contamination（テストセット汚染）のリスク**
+   ```
+   もしTest Accuracyで保存すると:
+   Epoch 1: Val 84.5%  Test 83.2%
+   Epoch 2: Val 85.2%  Test 84.1%
+   Epoch 3: Val 85.8%  Test 86.0%
+   Epoch 4: Val 85.1%  Test 87.2%  ← Test高いので保存
+   Epoch 5: Val 84.9%  Test 88.0%  ← Test高いので保存
+
+   → Testデータに最適化されてしまう
+   → 新しい未知データでは性能が落ちる可能性
+   ```
+
+2. **機械学習の鉄則**
+   > **"Never touch the test set until final evaluation"**
+   > （最終評価まで、Testセットに触れるな）
+
+   - Test setは「モデル選択」に使うべきではない
+   - Test setは「最終評価」のみに使用
+
+3. **正しいワークフロー**
+   ```
+   Val Accuracyでモデル選択
+     ↓
+   Best modelを保存
+     ↓
+   学習完了後、Test setで1回だけ最終評価
+     ↓
+   Test Accuracyが真の性能指標
+   ```
+
+**Testデータの正しい使い方**:
+- ✅ 学習ログで各エポックのTest精度を**記録**（学習の安定性確認）
+- ✅ 全エポックのTest平均精度を**表示**（安定性の指標）
+- ❌ Test精度で**モデル選択**はしない
+
+**実装例**:
+```python
+# train_model()の実装
+for epoch in range(epochs):
+    # Train
+    train_loss = train_epoch(model, train_loader, optimizer, device)
+
+    # Val評価（モデル選択用）
+    val_accuracy = evaluate(model, val_loader, device)
+
+    # Test評価（ログ記録のみ、モデル選択には使わない）
+    test_accuracy = evaluate(model, test_loader, device)
+    print(f"Test Accuracy: {test_accuracy:.2%}")  # ← ログ表示のみ
+
+    # Best model保存（Val基準）
+    if val_accuracy > best_val_accuracy:
+        save_model(model)  # ← Val基準で保存（正しい）
+```
+
+**まとめ**:
+- **モデル保存基準**: Val Accuracy（過学習防止）
+- **最終評価**: Test Accuracy（真の性能）
+- **ログ記録**: Test平均Accuracy（学習の安定性確認）
+
 ---
 
 ### 3. **Test（テスト用）** - モデルの「本番試験」

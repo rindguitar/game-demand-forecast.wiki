@@ -31,6 +31,7 @@
 - **[トピック抽出（BERTopic）](Topic-Extraction-BERTopic)** - トピック抽出とは何か、用語解説、使い方
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
+- **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
 
 ---
 
@@ -42,6 +43,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-05-20: モデルの解釈性（Explainable AI）解説を追加
 - 2026-05-14: ヒューリスティック自動分類解説を追加
 - 2026-05-07: クロスバリデーション解説を追加
 - 2026-05-07: langdetect解説を追加（英語信頼スコア・ナイーブベイズ分類器・閾値の根拠）

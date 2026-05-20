@@ -133,13 +133,39 @@ Stage 2: LLM に「greatを重視しすぎ。boredが皮肉文脈で
 
 ---
 
-## 推奨ライブラリ
+## 推奨ライブラリと手法の対応
+
+各ライブラリは特定の手法に特化している。**「ライブラリAでBの手法が使える」とは限らない**点に注意。
+
+| ライブラリ | Attention | Integrated Gradients | SHAP | LIME |
+|---|---|---|---|---|
+| **transformers-interpret** | ✗ | **○（主力）** | ✗ | ✗ |
+| **captum** | △ | **○（主力）** | △ | ✗ |
+| **shap** | ✗ | ✗ | **○（主力）** | ✗ |
+| **lime** | ✗ | ✗ | ✗ | **○（主力）** |
+
+### 各ライブラリの特徴
 
 | ライブラリ | 特徴 |
 |---|---|
-| **transformers-interpret** | DistilBERTに最適化、コード少なめ |
-| **shap** | 標準的、可視化が綺麗 |
-| **captum** | PyTorch公式、柔軟性高い |
+| **transformers-interpret** | DistilBERT等のTransformer特化。内部でCaptumを呼び出し、Layer Integrated Gradients を実行。コード少なめで導入しやすい。 |
+| **captum** | PyTorch公式。Integrated Gradients以外にも多数の勾配ベース手法を提供。柔軟性高いがコード量が増える。 |
+| **shap** | Shapley値ベースの統一的なフレームワーク。可視化機能が豊富。Transformer系はやや低速。 |
+| **lime** | モデル非依存。任意のブラックボックスモデルに使える。摂動を作るため結果がややブレやすい。 |
+
+### 手法の関係性
+
+数学的・実装的な観点では：
+
+- **Integrated Gradients ≈ SHAP**: 理論的に関係があり、結果も類似することが多い
+- **LIME**: 別アプローチ（モデルを問わない簡易版・結果はやや異なる）
+- **Attention**: モデル内部の「注目度」であって寄与度ではない（別物）
+
+### 本プロジェクトでの選定
+
+DistilBERTを使用しているため `transformers-interpret` を採用。Integrated Gradients で「どの単語が予測の根拠になったか」を可視化可能。SHAPと同等の情報が得られる。
+
+将来的に手法を比較したい場合は `shap` / `lime` を追加導入する。
 
 ---
 

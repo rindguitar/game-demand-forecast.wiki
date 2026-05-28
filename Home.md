@@ -32,6 +32,8 @@
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
 - **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
+- **[Layer Integrated Gradients](Layer-Integrated-Gradients)** - 勾配積分による寄与度算出の仕組み・ベースライン・「Layer」の意味
+- **[アトリビューション集計指標](Attribution-Score-Aggregation)** - mean_score / total_score の意味と使い分け
 
 ---
 
@@ -43,6 +45,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-05-28: Layer Integrated Gradients・アトリビューション集計指標 解説を追加
 - 2026-05-20: モデルの解釈性（Explainable AI）解説を追加
 - 2026-05-14: ヒューリスティック自動分類解説を追加
 - 2026-05-07: クロスバリデーション解説を追加

@@ -19,6 +19,8 @@
 - **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
 
 ### ライブラリ
+- **[DistilBERT](DistilBERT)** - 軽量版BERTモデル・知識蒸留・WordPiece Tokenizer・本プロジェクトでの使い方
+- **[BERTopic（トピック抽出）](Topic-Extraction-BERTopic)** - 4ステップでトピック抽出する仕組み・用語解説・使い方
 - **[langdetect](langdetect)** - 言語検出ライブラリの仕組み・英語信頼スコアの計算方法・閾値の根拠
 
 ### 機械学習基礎知識
@@ -28,7 +30,6 @@
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
-- **[トピック抽出（BERTopic）](Topic-Extraction-BERTopic)** - トピック抽出とは何か、用語解説、使い方
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
 - **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
@@ -45,6 +46,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-05-28: DistilBERT 解説をライブラリセクションに追加・BERTopicをライブラリセクションへ移動
 - 2026-05-28: Layer Integrated Gradients・アトリビューション集計指標 解説を追加
 - 2026-05-20: モデルの解釈性（Explainable AI）解説を追加
 - 2026-05-14: ヒューリスティック自動分類解説を追加

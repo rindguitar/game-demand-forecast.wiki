@@ -29,6 +29,7 @@
 - **[過学習（Overfitting）](Overfitting)** - 過学習とは何か、なぜ起きるのか、防ぐ方法（Issue #6の実例付き）
 - **[汎化性能（Generalization）](Generalization)** - 未知データへの対応力・Test Accの正体・過学習との関係
 - **[データリーケージ（Data Leakage）](Data-Leakage)** - 評価の公平性が壊れる現象・3パターン・防ぎ方
+- **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ・分布の概念
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
@@ -48,6 +49,7 @@
 
 ## 🔄 更新履歴
 
+- 2026-05-28: Out-of-Distribution（OOD）とドメインシフト 解説を追加
 - 2026-05-28: 汎化性能（Generalization）解説を追加
 - 2026-05-28: データリーケージ（Data Leakage）解説を追加
 - 2026-05-28: DistilBERT 解説をライブラリセクションに追加・BERTopicをライブラリセクションへ移動

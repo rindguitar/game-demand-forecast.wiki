@@ -704,6 +704,7 @@ model = TinyBertForSequenceClassification.from_pretrained(
 - **[Issue #6](https://github.com/rindguitar/game-demand-forecast/issues/6)**: PyTorch感情分析モデルをゼロから学習
   - Phase 1: 過学習検出（Val-Test Gap 7.34%）
   - Phase 2: データ量5倍で過学習解消、目標達成
+- **[汎化性能（Generalization）](Generalization)**: 過学習の表裏一体の概念（未知データへの対応力）
 - **[Train/Val/Test Split](Train-Val-Test-Split)**: データセット分割の基礎知識
 - **[NaN（欠損データ）](NaN-Missing-Data)**: データ品質の重要性
 

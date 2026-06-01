@@ -31,6 +31,7 @@
 - **[データリーケージ（Data Leakage）](Data-Leakage)** - 評価の公平性が壊れる現象・3パターン・防ぎ方
 - **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ・分布の概念
 - **[対照実験（Controlled Experiment）](Controlled-Experiment)** - 比較の信頼性・独立変数/統制変数/従属変数
+- **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か・サンプリングバイアス
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
@@ -50,6 +51,10 @@
 
 ## 🔄 更新履歴
 
+<details>
+<summary>クリックで開閉（全21件）</summary>
+
+- 2026-05-28: 代表性（Representativeness）解説を追加
 - 2026-05-28: 対照実験（Controlled Experiment）解説を追加
 - 2026-05-28: Out-of-Distribution（OOD）とドメインシフト 解説を追加
 - 2026-05-28: 汎化性能（Generalization）解説を追加
@@ -70,3 +75,5 @@
 - 2026-04-08: 感情分析精度検証レポート（Issue #5）を追加
 - 2026-04-01: Wiki初期化、GPU関連ドキュメント・言語選択分析を移行
 - 2026-04-01: ゲームレビューデータセット比較を追加
+
+</details>

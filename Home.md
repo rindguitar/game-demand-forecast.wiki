@@ -34,6 +34,8 @@
 - **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か・サンプリングバイアス
 - **[Precision / Recall / F1スコア](Precision-Recall-F1)** - 混同行列・誤検出と見逃し・Accuracyとの違い
 - **[McNemar検定](McNemar-Test)** - 同じデータで2モデルを比較・精度差が誤差か検定・食い違いサンプルに注目
+- **[ドメイン適応事前学習（DAPT）](Domain-Adaptive-Pretraining)** - 微調整の前に未ラベルドメインテキストでMLM・ドメインの言語に慣れさせる
+- **[Hard-example mining](Hard-Example-Mining)** - 間違える難例に学習を集中・ラベルノイズとの注意
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
@@ -54,8 +56,9 @@
 ## 🔄 更新履歴
 
 <details>
-<summary>クリックで開閉（全23件）</summary>
+<summary>クリックで開閉（全25件）</summary>
 
+- 2026-06-02: ドメイン適応事前学習（DAPT）・Hard-example mining 解説を追加（Issue #21・Steam特化の打ち手）
 - 2026-06-02: McNemar検定 解説を追加（Issue #21・モデル比較の有意差検定）
 - 2026-05-28: Precision / Recall / F1スコア 解説を追加
 - 2026-05-28: 代表性（Representativeness）解説を追加

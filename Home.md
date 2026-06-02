@@ -32,6 +32,7 @@
 - **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ・分布の概念
 - **[対照実験（Controlled Experiment）](Controlled-Experiment)** - 比較の信頼性・独立変数/統制変数/従属変数
 - **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か・サンプリングバイアス
+- **[Precision / Recall / F1スコア](Precision-Recall-F1)** - 混同行列・誤検出と見逃し・Accuracyとの違い
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
@@ -52,8 +53,9 @@
 ## 🔄 更新履歴
 
 <details>
-<summary>クリックで開閉（全21件）</summary>
+<summary>クリックで開閉（全22件）</summary>
 
+- 2026-05-28: Precision / Recall / F1スコア 解説を追加
 - 2026-05-28: 代表性（Representativeness）解説を追加
 - 2026-05-28: 対照実験（Controlled Experiment）解説を追加
 - 2026-05-28: Out-of-Distribution（OOD）とドメインシフト 解説を追加

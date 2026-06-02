@@ -75,6 +75,7 @@ DAPTで「このドメインではこの語がどんな **文脈** で出るか�
 
 ## 関連ドキュメント
 
+- **[Masked Language Modeling（MLM）](Masked-Language-Modeling)** - DAPTが回す「穴埋め」事前学習の中身
 - **[Hard-example mining](Hard-Example-Mining)** - DAPTが土台、hard-exampleが仕上げ（補完関係）
 - **[DistilBERT](DistilBERT)** - 事前学習（MLM）で作られたモデルの構造
 - **[Out-of-Distribution（OOD）](Out-of-Distribution)** - ドメインのズレをどう埋めるか

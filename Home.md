@@ -39,6 +39,7 @@
 - **[Hard-example mining](Hard-Example-Mining)** - 間違える難例に学習を集中・ラベルノイズとの注意
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
+- **[FeasibilityとBenchmarkの違い](Feasibility-vs-Benchmark)** - 「やれるか(GO/NO-GO)」と「どれくらい良いか(性能)」の区別
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
@@ -58,8 +59,9 @@
 ## 🔄 更新履歴
 
 <details>
-<summary>クリックで開閉（全27件）</summary>
+<summary>クリックで開閉（全28件）</summary>
 
+- 2026-06-04: FeasibilityとBenchmarkの違い 解説を追加（DAPT着手判断・Issue #19）
 - 2026-06-04: テキスト正規化 解説を追加（スラング/顔文字対応・Issue #19・用語の注意）
 - 2026-06-02: Masked Language Modeling（MLM）解説を追加（事前学習の仕組み・DAPTの土台）
 - 2026-06-02: ドメイン適応事前学習（DAPT）・Hard-example mining 解説を追加（Issue #21・Steam特化の打ち手）

@@ -42,6 +42,7 @@
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
+- **[テキスト正規化](Text-Normalization)** - 表記を標準形に揃える前処理・スラング/顔文字対応・「正規化」の用語注意
 - **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
 - **[Layer Integrated Gradients](Layer-Integrated-Gradients)** - 勾配積分による寄与度算出の仕組み・ベースライン・「Layer」の意味
 - **[アトリビューション集計指標](Attribution-Score-Aggregation)** - mean_score / total_score の意味と使い分け
@@ -57,8 +58,9 @@
 ## 🔄 更新履歴
 
 <details>
-<summary>クリックで開閉（全26件）</summary>
+<summary>クリックで開閉（全27件）</summary>
 
+- 2026-06-04: テキスト正規化 解説を追加（スラング/顔文字対応・Issue #19・用語の注意）
 - 2026-06-02: Masked Language Modeling（MLM）解説を追加（事前学習の仕組み・DAPTの土台）
 - 2026-06-02: ドメイン適応事前学習（DAPT）・Hard-example mining 解説を追加（Issue #21・Steam特化の打ち手）
 - 2026-06-02: McNemar検定 解説を追加（Issue #21・モデル比較の有意差検定）

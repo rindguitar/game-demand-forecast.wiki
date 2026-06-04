@@ -38,7 +38,8 @@
 - **[ドメイン適応事前学習（DAPT）](Domain-Adaptive-Pretraining)** - 微調整の前に未ラベルドメインテキストでMLM・ドメインの言語に慣れさせる
 - **[Hard-example mining](Hard-Example-Mining)** - 間違える難例に学習を集中・ラベルノイズとの注意
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
-- **[ランダムシード選択ガイド](Random-Seed-Selection)** - ランダムシードの影響と選択基準（Learning Curve実験より）
+- **[ランダムシード選択ガイド](Random-Seed-Selection)** - 乱数が使われる段階・固定すべき箇所・本番モデルの選び方
+- **[標準偏差（Standard Deviation）](Standard-Deviation)** - ばらつきの大きさ・「平均±SD」の読み方・安定性の指標
 - **[FeasibilityとBenchmarkの違い](Feasibility-vs-Benchmark)** - 「やれるか(GO/NO-GO)」と「どれくらい良いか(性能)」の区別
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
@@ -59,8 +60,10 @@
 ## 🔄 更新履歴
 
 <details>
-<summary>クリックで開閉（全28件）</summary>
+<summary>クリックで開閉</summary>
 
+- 2026-06-05: 標準偏差（Standard Deviation）解説を追加（多シード検証の指標・Issue #24）
+- 2026-06-05: 基礎知識ページ6本を平易化・圧縮（用語の橋渡し強化）
 - 2026-06-04: FeasibilityとBenchmarkの違い 解説を追加（DAPT着手判断・Issue #19）
 - 2026-06-04: テキスト正規化 解説を追加（スラング/顔文字対応・Issue #19・用語の注意）
 - 2026-06-02: Masked Language Modeling（MLM）解説を追加（事前学習の仕組み・DAPTの土台）

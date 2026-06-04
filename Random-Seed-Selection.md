@@ -98,6 +98,7 @@ print(mean(accs), std(accs))           # 例: 89.9% ± 4.3%
 - （感情分析モデルの高精度化そのものは一旦中断中。）
 
 ## 関連ページ
+- [[標準偏差（Standard Deviation）|Standard-Deviation]]
 - [[推論パイプライン|Inference-Pipeline]]
 - [[過学習（Overfitting）|Overfitting]]
 - [[Train/Val/Test分割|Train-Val-Test-Split]]

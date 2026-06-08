@@ -32,6 +32,7 @@
 - **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ・分布の概念
 - **[対照実験（Controlled Experiment）](Controlled-Experiment)** - 比較の信頼性・独立変数/統制変数/従属変数
 - **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か・サンプリングバイアス
+- **[クラス分類（Classification）](Classification)** - 二値/多クラス/マルチラベルの違い・softmaxとsigmoid・回帰/クラスタリングとの区別
 - **[Precision / Recall / F1スコア](Precision-Recall-F1)** - 混同行列・誤検出と見逃し・Accuracyとの違い
 - **[McNemar検定](McNemar-Test)** - 同じデータで2モデルを比較・精度差が誤差か検定・食い違いサンプルに注目
 - **[Masked Language Modeling（MLM）](Masked-Language-Modeling)** - 単語を隠して当てる穴埋め事前学習・自己教師あり・ラベル不要
@@ -62,6 +63,7 @@
 <details>
 <summary>クリックで開閉</summary>
 
+- 2026-06-05: クラス分類（Classification）解説を追加（二値/多クラス/マルチラベル・回帰/クラスタリングとの区別）
 - 2026-06-05: 標準偏差（Standard Deviation）解説を追加（多シード検証の指標・Issue #24）
 - 2026-06-05: 基礎知識ページ6本を平易化・圧縮（用語の橋渡し強化）
 - 2026-06-04: FeasibilityとBenchmarkの違い 解説を追加（DAPT着手判断・Issue #19）

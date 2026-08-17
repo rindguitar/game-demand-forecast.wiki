@@ -2,28 +2,15 @@
 
 ゲーム業界のプレイヤー需要予測システムのドキュメント
 
+各ジャンルをクリックすると開きます。
+
 ---
 
 ## 📚 技術ドキュメント
 
-### GPU・環境関連
-- **[GPU Benchmark Results](GPU-Benchmark-Results)** - GTX 1060 6GBの性能評価結果
-- **[Cloud GPU Analysis](Cloud-GPU-Analysis)** - クラウドGPU必要性の分析
-- **[Finetuning Benchmark](Finetuning-Benchmark)** - DistilBERTファインチューニングベンチマーク結果
+<details>
+<summary><b>機械学習の基礎知識</b> — 分野を問わず通じる概念（学習・評価・データ設計・実験の進め方）</summary>
 
-### プロジェクト設計
-- **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
-- **[Game Review Datasets](Game-Review-Datasets)** - 利用可能なゲームレビューデータセット比較
-
-### 実装・検証結果
-- **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
-
-### ライブラリ
-- **[DistilBERT](DistilBERT)** - 軽量版BERTモデル・知識蒸留・WordPiece Tokenizer・本プロジェクトでの使い方
-- **[BERTopic（トピック抽出）](Topic-Extraction-BERTopic)** - 4ステップでトピック抽出する仕組み・用語解説・使い方
-- **[langdetect](langdetect)** - 言語検出ライブラリの仕組み・英語信頼スコアの計算方法・閾値の根拠
-
-### 機械学習基礎知識
 - **[Train/Val/Test Split](Train-Val-Test-Split)** - データセット分割の役割と必要性（学習・検証・テストの違い）
 - **[NaN（欠損データ）](NaN-Missing-Data)** - NaNとは何か、発生理由、対処法
 - **[過学習（Overfitting）](Overfitting)** - 過学習とは何か、なぜ起きるのか、防ぐ方法（Issue #6の実例付き）
@@ -32,25 +19,72 @@
 - **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ・分布の概念
 - **[対照実験（Controlled Experiment）](Controlled-Experiment)** - 比較の信頼性・独立変数/統制変数/従属変数
 - **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か・サンプリングバイアス
+- **[学習用データと測定用データの違い](Training-Data-vs-Measurement-Data)** - 鍛えるためのデータと測るためのデータ・クラス均衡と自然比率・増量では直らない歪み
 - **[クラス分類（Classification）](Classification)** - 二値/多クラス/マルチラベルの違い・softmaxとsigmoid・回帰/クラスタリングとの区別
 - **[Precision / Recall / F1スコア](Precision-Recall-F1)** - 混同行列・誤検出と見逃し・Accuracyとの違い
 - **[McNemar検定](McNemar-Test)** - 同じデータで2モデルを比較・精度差が誤差か検定・食い違いサンプルに注目
-- **[Masked Language Modeling（MLM）](Masked-Language-Modeling)** - 単語を隠して当てる穴埋め事前学習・自己教師あり・ラベル不要
-- **[ドメイン適応事前学習（DAPT）](Domain-Adaptive-Pretraining)** - 微調整の前に未ラベルドメインテキストでMLM・ドメインの言語に慣れさせる
+- **[標準偏差（Standard Deviation）](Standard-Deviation)** - ばらつきの大きさ・「平均±SD」の読み方・安定性の指標
 - **[Hard-example mining](Hard-Example-Mining)** - 間違える難例に学習を集中・ラベルノイズとの注意
 - **[推論パイプライン（Inference Pipeline）](Inference-Pipeline)** - 学習済みモデルを使うための実装パターン
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - 乱数が使われる段階・固定すべき箇所・本番モデルの選び方
-- **[標準偏差（Standard Deviation）](Standard-Deviation)** - ばらつきの大きさ・「平均±SD」の読み方・安定性の指標
 - **[FeasibilityとBenchmarkの違い](Feasibility-vs-Benchmark)** - 「やれるか(GO/NO-GO)」と「どれくらい良いか(性能)」の区別
 - **[ハイパーパラメータとモデルパラメータ](Hyperparameters-vs-Model-Parameters)** - 2種類のパラメータの違いと調整方法
 - **[クロスバリデーション](Cross-Validation)** - 交差検証の仕組み・通常分割との違い・使い分け
 - **[ヒューリスティック自動分類](Heuristic-Classification)** - ルールベース分類の仕組み・機械学習との使い分け
+
+</details>
+
+<details>
+<summary><b>感情分析・NLP</b> — 自然言語処理・事前学習・テキスト前処理</summary>
+
+- **[Masked Language Modeling（MLM）](Masked-Language-Modeling)** - 単語を隠して当てる穴埋め事前学習・自己教師あり・ラベル不要
+- **[ドメイン適応事前学習（DAPT）](Domain-Adaptive-Pretraining)** - 微調整の前に未ラベルドメインテキストでMLM・ドメインの言語に慣れさせる
 - **[テキスト正規化](Text-Normalization)** - 表記を標準形に揃える前処理・スラング/顔文字対応・「正規化」の用語注意
+
+</details>
+
+<details>
+<summary><b>時系列予測</b> — 時間軸に並べたデータの扱い</summary>
+
+- **[時系列データの密度と粒度](Time-Series-Data-Density)** - 「時点×値」の表を作れるか・1マスあたりの件数・件数で集めるか期間で集めるか
+
+</details>
+
+<details>
+<summary><b>モデルの解釈性</b> — なぜそう判定したのかを調べる手法</summary>
+
 - **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
 - **[Layer Integrated Gradients](Layer-Integrated-Gradients)** - 勾配積分による寄与度算出の仕組み・ベースライン・「Layer」の意味
 - **[アトリビューション集計指標](Attribution-Score-Aggregation)** - mean_score / total_score の意味と使い分け
-- **[学習用データと測定用データの違い](Training-Data-vs-Measurement-Data)** - 鍛えるためのデータと測るためのデータ・クラス均衡と自然比率・増量では直らない歪み
-- **[時系列データの密度と粒度](Time-Series-Data-Density)** - 「時点×値」の表を作れるか・1マスあたりの件数・件数で集めるか期間で集めるか
+
+</details>
+
+<details>
+<summary><b>ライブラリ</b> — 使っているモデル・ツールの仕組み</summary>
+
+- **[DistilBERT](DistilBERT)** - 軽量版BERTモデル・知識蒸留・WordPiece Tokenizer・本プロジェクトでの使い方
+- **[BERTopic（トピック抽出）](Topic-Extraction-BERTopic)** - 4ステップでトピック抽出する仕組み・用語解説・使い方
+- **[langdetect](langdetect)** - 言語検出ライブラリの仕組み・英語信頼スコアの計算方法・閾値の根拠
+
+</details>
+
+<details>
+<summary><b>GPU・環境</b> — ハードウェア性能と実行環境の検討</summary>
+
+- **[GPU Benchmark Results](GPU-Benchmark-Results)** - GTX 1060 6GBの性能評価結果
+- **[Cloud GPU Analysis](Cloud-GPU-Analysis)** - クラウドGPU必要性の分析
+- **[Finetuning Benchmark](Finetuning-Benchmark)** - DistilBERTファインチューニングベンチマーク結果
+
+</details>
+
+<details>
+<summary><b>プロジェクト設計・検証レポート</b> — このプロジェクト固有の調査・判断</summary>
+
+- **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
+- **[Game Review Datasets](Game-Review-Datasets)** - 利用可能なゲームレビューデータセット比較
+- **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
+
+</details>
 
 ---
 
@@ -65,6 +99,7 @@
 <details>
 <summary>クリックで開閉</summary>
 
+- 2026-08-18: Home をジャンル別の折り畳み構成に再編（機械学習基礎知識から 感情分析・NLP / 時系列予測 / モデルの解釈性 を分離）
 - 2026-08-18: 学習用データと測定用データの違い・時系列データの密度と粒度 の解説を追加（時系列フェーズ着手前のデータ収集設計・Issue #31 / #32）
 - 2026-06-05: クラス分類（Classification）解説を追加（二値/多クラス/マルチラベル・回帰/クラスタリングとの区別）
 - 2026-06-05: 標準偏差（Standard Deviation）解説を追加（多シード検証の指標・Issue #24）

@@ -49,6 +49,8 @@
 - **[モデルの解釈性](Model-Interpretability)** - Explainable AI・Attention/SHAP/LIME/Integrated Gradients の比較
 - **[Layer Integrated Gradients](Layer-Integrated-Gradients)** - 勾配積分による寄与度算出の仕組み・ベースライン・「Layer」の意味
 - **[アトリビューション集計指標](Attribution-Score-Aggregation)** - mean_score / total_score の意味と使い分け
+- **[学習用データと測定用データの違い](Training-Data-vs-Measurement-Data)** - 鍛えるためのデータと測るためのデータ・クラス均衡と自然比率・増量では直らない歪み
+- **[時系列データの密度と粒度](Time-Series-Data-Density)** - 「時点×値」の表を作れるか・1マスあたりの件数・件数で集めるか期間で集めるか
 
 ---
 
@@ -63,6 +65,7 @@
 <details>
 <summary>クリックで開閉</summary>
 
+- 2026-08-18: 学習用データと測定用データの違い・時系列データの密度と粒度 の解説を追加（時系列フェーズ着手前のデータ収集設計・Issue #31 / #32）
 - 2026-06-05: クラス分類（Classification）解説を追加（二値/多クラス/マルチラベル・回帰/クラスタリングとの区別）
 - 2026-06-05: 標準偏差（Standard Deviation）解説を追加（多シード検証の指標・Issue #24）
 - 2026-06-05: 基礎知識ページ6本を平易化・圧縮（用語の橋渡し強化）

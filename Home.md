@@ -83,6 +83,7 @@
 
 - **[Language Selection Analysis](Language-Selection-Analysis)** - 英語 vs 日本語の言語選択分析
 - **[Game Review Datasets](Game-Review-Datasets)** - 利用可能なゲームレビューデータセット比較
+- **[成果物の設計（予測結果をどう見せるか）](Forecast-Output-Design)** - 株価チャート型・Y軸を言及数にする理由・充足度の配色と色覚多様性の検証
 - **[Sentiment Analysis Validation](Sentiment-Analysis-Validation)** - 感情分析精度検証レポート（Issue #5）
 
 </details>
@@ -100,6 +101,7 @@
 <details>
 <summary>クリックで開閉</summary>
 
+- 2026-08-18: 成果物の設計を追加（株価チャート型・配色を検証ツールで決定）／需要スコアの未確定論点を解消
 - 2026-08-18: 需要スコアの骨格を決定し反映（好意度は掛けず軸を分ける／不満と不具合の仕分け／プレイ時間の重み付けの罠）
 - 2026-08-18: 需要スコア（Demand Score）解説を追加（Phase 10の最終成果物・Steam APIで取れるもの/取れないものの実測付き）
 - 2026-08-18: Home をジャンル別の折り畳み構成に再編（機械学習基礎知識から 感情分析・NLP / 時系列予測 / モデルの解釈性 を分離）

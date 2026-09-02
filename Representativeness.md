@@ -99,3 +99,5 @@
 - **[汎化性能（Generalization）](Generalization)** - 代表性のあるテストで測る対象
 - **[Out-of-Distribution（OOD）とドメインシフト](Out-of-Distribution)** - 学習と本番のデータ傾向のズレ
 - **[クロスバリデーション](Cross-Validation)** - 限られたデータを有効活用する手法
+- **[件数で均衡させても、量では偏る](Count-vs-Volume-Balance)** - 件数を揃えても代表性は保証されない
+- **[データ源が本当に何を返しているか確かめる](Verifying-Data-Sources)** - 母集団そのものが想定と違う場合

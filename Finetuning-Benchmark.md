@@ -356,7 +356,7 @@ Total Parameters: 約66M
 
 **関連リンク**:
 - [Issue #6: PyTorchで感情分析モデルをゼロから学習](https://github.com/rindguitar/game-demand-forecast/issues/6)
-- [GPU Performance Benchmark](GPU-Performance-Benchmark)
+- [GPU Performance Benchmark](GPU-Benchmark-Results)
 - [Sentiment Analysis Validation](Sentiment-Analysis-Validation)
 
 ---

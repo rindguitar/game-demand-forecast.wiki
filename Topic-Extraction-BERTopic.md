@@ -25,10 +25,10 @@ BERTopicは次の流れで自動的にトピックを見つける。
 ```
 
 ### ② 次元削減（UMAP）：数字を扱いやすく縮める
-①の数字は384個など長いので、2〜5個に圧縮する。計算を軽くし、近い/遠いを判定しやすくするため。
+①の数字は384個など長いので、2〜5個に圧縮する。数字が多いままだと「近い/遠い」の判定が効かなくなるため（詳しくは[次元削減とクラスタリング](Dimensionality-Reduction-Clustering)）。**件数が増えたときに最初に詰まるのがここ**。
 
 ### ③ クラスタリング（HDBSCAN）：近いもの同士をまとめる
-縮めた空間で、**近い位置にあるレビューを1グループ**にする。これが1つのトピック。
+縮めた空間で、**混み合っている場所を1グループ**にする。これが1つのトピック。グループの数を先に決めなくてよく、どこにも属さないレビューを「どれでもない」（Outlier）にできるのが特徴（同じく[次元削減とクラスタリング](Dimensionality-Reduction-Clustering)）。
 
 ### ④ 代表単語の抽出（c-TF-IDF）：各グループの特徴語を出す
 各グループで「そのグループだけに目立つ単語」を選び、トピックの中身を表す。
@@ -113,6 +113,7 @@ python scripts/nlp/extract_topics.py --input <レビューCSV>
 ## 関連ページ
 - [[感情分析の検証|Sentiment-Analysis-Validation]]
 - [[langdetect（言語判定）|langdetect]]
+- **[次元削減とクラスタリング](Dimensionality-Reduction-Clustering)** - ②と③で何をしているか・UMAPとHDBSCANの中身
 - **[時系列データの密度と粒度](Time-Series-Data-Density)** - トピック数が密度の分母になる
 - **[パネル設計（誰を追い続けるか）](Panel-Design)** - どの対象を集めるかが、拾えるトピックを決める
 - [BERTopic公式ドキュメント](https://maartengr.github.io/BERTopic/)

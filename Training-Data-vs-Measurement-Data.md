@@ -138,3 +138,4 @@
 - **[時系列データの密度と粒度](Time-Series-Data-Density)** - もう一方の制約（量の問題）
 - **[Train/Val/Test Split](Train-Val-Test-Split)** - 学習用と評価用の使い分け
 - **[クラス分類（Classification）](Classification)** - クラスという言葉の意味
+- **[ゲームレビューデータセット比較](Game-Review-Datasets)** - 既存の公開データセットを使えるかの調査

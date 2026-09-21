@@ -109,3 +109,9 @@ while len(reviews) < num:
 | `lang_confidence` | `0.8` | 英語信頼スコアの閾値 |
 | `DetectorFactory.seed` | `0` | 再現性確保のための固定シード |
 | `min_length` | `20文字` | langdetect適用前の最小文字数（短文は除外） |
+
+---
+
+## 関連ドキュメント
+
+- **[言語選択の分析：英語 vs 日本語](Language-Selection-Analysis)** - どの言語で集めるかの判断

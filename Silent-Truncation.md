@@ -177,3 +177,4 @@ APIが返さなくなった            → 要確認
 - **[パネル設計（誰を追い続けるか）](Panel-Design)** - 顔ぶれの変化が偽の成長を作る、もう一つの経路
 - **[代表性（Representativeness）](Representativeness)** - サンプルが母集団の縮図か
 - **[学習用データと測定用データの違い](Training-Data-vs-Measurement-Data)** - 集め方が測定結果を作ってしまう問題
+- **[黙って既定値に戻る](Silent-Fallback)** - 同じ「エラーが出ないまま間違う」の、プログラムの呼び出しでの形

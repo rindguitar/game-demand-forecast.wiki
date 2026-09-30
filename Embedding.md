@@ -137,3 +137,4 @@ Co-op       ↔  play friends   まったく別の語
 - **[トピック抽出（BERTopic）](Topic-Extraction-BERTopic)** - 埋め込みを使って話題ごとにまとめる手法
 - **[DistilBERT](DistilBERT)** - トークン分割と埋め込み層を持つモデル本体
 - **[Layer Integrated Gradients](Layer-Integrated-Gradients)** - 埋め込み層を対象に寄与度を測る手法
+- **[閉じた語彙と開いた語彙](Closed-Vocabulary)** - 開いた語を、意味の近さで閉じた語彙に写す使い方

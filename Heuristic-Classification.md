@@ -81,3 +81,4 @@ else:
 
 - **[langdetect](langdetect)** - 言語検出ライブラリ（ヒューリスティックではなくナイーブベイズ）
 - **[トピック抽出（BERTopic）](Topic-Extraction-BERTopic)** - 機械学習ベースのトピック分類
+- **[閉じた語彙と開いた語彙](Closed-Vocabulary)** - ルールの語彙リストを保守し続けられるかの分かれ目

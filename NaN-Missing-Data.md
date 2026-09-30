@@ -50,4 +50,5 @@ model(NaN)   # ValueError: text input must be of type str ...
 
 ## 関連ページ
 - [[Train/Val/Test分割|Train-Val-Test-Split]]
+- **[黙って既定値に戻る](Silent-Fallback)** - 「無い」を0で埋めると、測り忘れが見えなくなる
 - [Pandas: Working with missing data](https://pandas.pydata.org/docs/user_guide/missing_data.html)

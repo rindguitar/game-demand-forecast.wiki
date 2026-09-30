@@ -126,6 +126,8 @@ game time, time best, greatest game
 
 **311個という数字が出たことが収穫だった。** ここから「文字列照合では証拠が足りない」と分かり、照合方法を意味の近さに変える判断につながった（→ [埋め込み](Embedding)）。
 
+その後、証拠に使うタグ自体にも `Addictive`（病みつきになる）のような感想が混ざっていると分かり、全タグに一度だけ印を付けた（→ [閉じた語彙と開いた語彙](Closed-Vocabulary)）。
+
 - 判断の記録: `docs/decisions.md` 2026-09-21
 - 実装: `src/nlp/topic_category.py`
 
@@ -138,3 +140,5 @@ game time, time best, greatest game
 - **[需要スコア](Demand-Score)** - ①ゲーム要素が何に使われるか
 - **[NaNと欠損値](NaN-Missing-Data)** - 「無い」と「ゼロ」を区別する話
 - **[標本サイズと結論](Sample-Size-Effects)** - 同じく「見えていなかった」に気づいた例
+- **[閉じた語彙と開いた語彙](Closed-Vocabulary)** - 手で書く語彙リストが続くかどうか
+- **[黙って既定値に戻る](Silent-Fallback)** - 証拠を渡し忘れても黙って動いてしまう問題

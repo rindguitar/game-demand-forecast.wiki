@@ -65,3 +65,4 @@ Learning Curve 実験で seed を `42 / 123 / 456` の3つ用意して3回学習
 ## 関連ドキュメント
 - **[Train/Val/Test Split](Train-Val-Test-Split)** - 通常のデータ分割の役割と必要性
 - **[ランダムシード選択ガイド](Random-Seed-Selection)** - 分割の安定性とシードの関係
+- **[時系列は未来を隠して測る](Time-Series-Holdout)** - 時系列では、切る時点をずらしながら測る（ふつうの分け方は未来を見てしまう）

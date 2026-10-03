@@ -131,3 +131,4 @@ Roguelike / Souls-like / Sandbox / Platformer / Horror / Hunting / Racing
 - **[階層的な粒度調整](Hierarchical-Granularity)** - 「束ねる利得」を測った仕組み
 - **[残余カテゴリ](Residual-Category)** - 同じく「見えていなかった」に気づいた例
 - **[交絡（Confounding）](Confounding)** - 別の要因が結論を作っていた例
+- **[単純な予測と比べる](Naive-Baseline)** - 過半数ぎりぎりの勝ちは、データが増えるとひっくり返る

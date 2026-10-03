@@ -73,3 +73,4 @@ train_test_split(df, test_size=0.15, stratify=df['label'], random_state=42)
 - [[クロスバリデーション|Cross-Validation]]
 - [[ランダムシード選択ガイド|Random-Seed-Selection]]
 - [[汎化性能（Generalization）|Generalization]]
+- **[時系列は未来を隠して測る](Time-Series-Holdout)** - 時系列では、ランダムに混ぜずに時間で切る

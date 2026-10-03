@@ -363,6 +363,6 @@ model = torch.quantization.quantize_dynamic(
 
 ## 関連ページ
 
-- [[Learning Curve実験結果|Learning-Curve-Experiment]]
+- [Learning Curve実験結果（Issue #11）](https://github.com/rindguitar/game-demand-forecast/issues/11)
 - [[Random Seed選択ガイド|Random-Seed-Selection]]
 - [[感情分析モデル検証|Sentiment-Analysis-Validation]]

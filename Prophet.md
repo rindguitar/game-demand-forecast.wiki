@@ -160,8 +160,20 @@ Prophet は、3つの部品の大きさ（傾き、波の高さ、山の高さ�
 
 学習が終わらなかったのは、118回のうち1回だった。**10秒で打ち切って**、その学習だけ Newton 法でやり直すようにした。また、入力の最後の桁の違いで、単位ごとの比が**最大1割**動いた（勝ち負けは変わらなかった）。CSV の読み方を固定して、同じ入力なら同じ結果になるようにした。
 
+### 発売を「水準の段差」としても渡した
+
+発売の山に加えて、**発売の週から後はずっと1になる印**を、追加の説明変数（`add_regressor`）として渡した。説明変数とは、予測の手がかりとして渡す、日付以外の追加の列のこと。山が過ぎたあとも、ふだんの高さが上がったまま残る分を、発売のせいにするための印である（→ [既知の出来事を予測に渡す](Known-Events)）。
+
+年次の季節性ありで勝った単位は、山だけを渡したときと比べて、学習期間の平均に対して 9 → 11 / 59、直近4週の平均に対して 8 → 11 / 59 と、少し良くなった。ただし、勝ちの基準（比べる相手2つの両方に 40 / 59 以上）には届かなかった（→ [単純な予測と比べる](Naive-Baseline)）。
+
+### 確かめ用の期間で設定を選んだ
+
+トレンドの曲がりやすさと、季節性の効き具合を、学習期間の最後の26週（確かめ用の期間）で選んだ（→ [時系列は未来を隠して測る](Time-Series-Holdout)）。年次の季節性ありで選ばれたのは、**季節性の効き具合 0.01**、つまり年次の季節性を**ほぼ効かせない**設定だった（既定値は 10）。
+
+選んだ設定でテスト期間を測っても、いちばん良くて **25 / 59**（年次の季節性なし × 直近4週の平均）だった。基準に届かず、[Issue #60](https://github.com/rindguitar/game-demand-forecast/issues/60) は保留になった。約2年半の観測では、**年次の季節性は、害のほうが大きかった**。
+
 - 実測値: `docs/experiments.md` 12.
-- 経緯: [Issue #41](https://github.com/rindguitar/game-demand-forecast/issues/41) / [PR #59](https://github.com/rindguitar/game-demand-forecast/pull/59)。次の改善は [Issue #60](https://github.com/rindguitar/game-demand-forecast/issues/60)
+- 経緯: [Issue #41](https://github.com/rindguitar/game-demand-forecast/issues/41) / [PR #59](https://github.com/rindguitar/game-demand-forecast/pull/59)。改善（[Issue #60](https://github.com/rindguitar/game-demand-forecast/issues/60)）は [PR #61](https://github.com/rindguitar/game-demand-forecast/pull/61)・[PR #62](https://github.com/rindguitar/game-demand-forecast/pull/62) で試し、保留になった
 - 打ち切りの注意点: `scripts/README.md`「Prophet の注意点」
 
 ---

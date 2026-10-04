@@ -128,6 +128,7 @@
 
 ### 2026-10-04
 - **新規5ページ**: [Prophet](Prophet) / [単純な予測と比べる](Naive-Baseline) / [平均絶対誤差](Mean-Absolute-Error) / [時系列は未来を隠して測る](Time-Series-Holdout) / [既知の出来事を予測に渡す](Known-Events)。[季節性](Seasonality) に「観測が2〜3周期しかないと、1回きりの出来事を季節と取り違える」節を追加。マップは59ページ・170本で作り直した
+- **改訂**: [Issue #60](https://github.com/rindguitar/game-demand-forecast/issues/60) の結果を [Prophet](Prophet)・[既知の出来事を予測に渡す](Known-Events)・[単純な予測と比べる](Naive-Baseline)・[季節性](Seasonality) に追記。[時系列は未来を隠して測る](Time-Series-Holdout) に「候補を多く試すほど、たまたま当たったものを選ぶ」節を追加
 
 ### 2026-10-01
 - **改訂**: [パネル設計](Panel-Design) に「集めた期間がずれていても、顔ぶれは変わる」節と、減衰期の N の決め方（手元の例に合わせすぎない・くり返す山は外さない）を追加

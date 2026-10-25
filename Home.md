@@ -126,6 +126,9 @@
 <summary>クリックで開閉</summary>
 
 
+### 2026-10-26
+- **改訂**: [需要スコア](Demand-Score) のレビュー数の取得元を `GetAppReviews` に更新（旧 `appreviews` が 2026-10-22 に廃止・Issue #67）
+
 ### 2026-10-04
 - **新規5ページ**: [Prophet](Prophet) / [単純な予測と比べる](Naive-Baseline) / [平均絶対誤差](Mean-Absolute-Error) / [時系列は未来を隠して測る](Time-Series-Holdout) / [既知の出来事を予測に渡す](Known-Events)。[季節性](Seasonality) に「観測が2〜3周期しかないと、1回きりの出来事を季節と取り違える」節を追加。マップは59ページ・170本で作り直した
 - **改訂**: [Issue #60](https://github.com/rindguitar/game-demand-forecast/issues/60) の結果を [Prophet](Prophet)・[既知の出来事を予測に渡す](Known-Events)・[単純な予測と比べる](Naive-Baseline)・[季節性](Seasonality) に追記。[時系列は未来を隠して測る](Time-Series-Holdout) に「候補を多く試すほど、たまたま当たったものを選ぶ」節を追加

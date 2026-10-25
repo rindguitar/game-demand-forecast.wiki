@@ -246,7 +246,7 @@ Aは好意的、Bは否定的。単純な掛け算では **Aが高得点、Bが�
 | 販売本数・DL数 | **取れない** | Valveは非公開。`appdetails` に該当フィールドなし。第三者サイトは推定値 |
 | 同時接続数（現在値） | 取れる | `GetNumberOfCurrentPlayers`・APIキー不要 |
 | 同時接続数（**過去の推移**） | **取れない** | 現在値1点のみ。履歴が欲しければ自分で定期取得して貯めるしかない |
-| レビュー数・ポジ率（累計） | 取れる | `appreviews` の `query_summary` |
+| レビュー数・ポジ率（累計） | 取れる | `GetAppReviews` の `query_summary`（旧 `appreviews` は 2026-10-22 に廃止） |
 | レビュー本文＋投稿日時 | 取れる | 過去に遡れる |
 | レビュアーのプレイ時間 | 取れる | `playtime_forever` / `playtime_at_review` / `playtime_last_two_weeks` |
 | 購入経路・返金の有無 | 取れる | `steam_purchase` / `received_for_free` / `refunded` |
